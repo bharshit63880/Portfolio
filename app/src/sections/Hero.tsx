@@ -107,11 +107,12 @@ export function Hero() {
               <p className="text-base sm:text-lg lg:text-xl text-gray-300 leading-relaxed">
                 Building{' '}
                 <span className="text-cyan font-semibold">
-                  scalable full-stack, real-time and distributed applications
+                  scalable full-stack, backend-heavy, real-time and distributed applications
                 </span>{' '}
                 using React, TypeScript, Node.js, Redis, Kafka and Docker, with
-                a focus on clean architecture, performance and reliable
-                backend systems.
+                a focus on system design, clean architecture, performance and
+                reliable backend systems. I also explore AI engineering,
+                including RAG, LangChain and LangGraph.
               </p>
 
               {/* Profile Stats */}
@@ -186,7 +187,8 @@ export function Hero() {
               {/* Resume */}
               <a
                 href="/Harshit-Bhardwaj.pdf"
-                download="Harshit-Bhardwaj.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="relative overflow-hidden px-5 py-3 sm:px-8 sm:py-4 font-display text-base sm:text-lg tracking-wider uppercase border border-purple/40 text-white hover:border-purple transition-all duration-300 group inline-flex items-center justify-center gap-2"
               >
                 <Download
@@ -194,7 +196,7 @@ export function Hero() {
                   className="text-purple group-hover:translate-y-0.5 transition-transform"
                 />
 
-                Download Resume
+                View / Download Resume
               </a>
             </div>
 
@@ -208,6 +210,10 @@ export function Hero() {
                 'Kafka',
                 'Redis',
                 'Socket.io',
+                'System Design',
+                'RAG',
+                'LangChain',
+                'LangGraph',
               ].map((skill, i) => (
                 <span
                   key={skill}
