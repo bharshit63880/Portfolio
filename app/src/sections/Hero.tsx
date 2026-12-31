@@ -185,8 +185,8 @@ export function Hero() {
 
               {/* Resume */}
               <a
-                href="/Harshit-Bhardwaj-Resume.pdf"
-                download="Harshit-Bhardwaj-Resume.pdf"
+                href="/Harshit-Bhardwaj.pdf"
+                download="Harshit-Bhardwaj.pdf"
                 className="relative overflow-hidden px-5 py-3 sm:px-8 sm:py-4 font-display text-base sm:text-lg tracking-wider uppercase border border-purple/40 text-white hover:border-purple transition-all duration-300 group inline-flex items-center justify-center gap-2"
               >
                 <Download
