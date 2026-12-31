@@ -16,9 +16,7 @@ import {
   GitBranch,
   Boxes,
   Gauge,
-  Lock,
   Globe,
-  HardDrive,
 } from 'lucide-react';
 
 const expertiseData = [
